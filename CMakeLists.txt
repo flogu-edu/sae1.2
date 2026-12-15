@@ -13,12 +13,7 @@ add_executable(SAE1.1
     utils/clearScreen.cpp
     utils/getRandomWord.cpp
     utils/getRandomNb.cpp
-    minigames/pendu/pendu.cpp
-    minigames/snake/snake.cpp
-    minigames/wordle/wordle.cpp
-    minigames/blackjack/func_blackjack.cpp
-    minigames/tictacstack/tictacstack.cpp
-    minigames/pow_n/func_pow_n.cpp
+    tictacstack/tictacstack.cpp
 )
 
 target_include_directories(SAE1.1 PRIVATE ${PROJECT_SOURCE_DIR})

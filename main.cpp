@@ -4,16 +4,10 @@
 #include "./index.h"
 
 int main() {
-    const int nbGame = 8;
+    const int nbGame = 2;
     std::string games[] = {
         "Exit",
-        "Pow n",
-        "Tic Tac Stack",
-        "Wordle",
-        "Pendu",
-        "Snake",
-        "BlackJack",
-        "2048"
+        "Tic Tac Stack"
     };
 
     bool continueMenu = true;

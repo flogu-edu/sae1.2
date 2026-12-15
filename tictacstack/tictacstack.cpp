@@ -3,17 +3,7 @@
 #include <limits>
 #include <cctype>
 
-#include "tictacstack_v2.h"
-
-struct grille{
-        int tailleGrille;
-        int tailleCase ;
-};
-
-struct position{
-        int colonne ;
-        int ligne ;
-};
+#include "tictacstack.h"
 
 void creerGrille(grille taille, std::string tab[][100]){
     int Morpion = (taille.tailleGrille * taille.tailleCase) + (taille.tailleGrille - 1);
